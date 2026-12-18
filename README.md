@@ -4,7 +4,7 @@ O **Dungeon Desk** é um app para Windows que ajuda o Mestre a conduzir sessões
 
 ## Instalar
 
-Baixe o `Dungeon-Desk-Setup-x.y.z.exe` da versão mais recente em **[Releases](https://github.com/offstageskyfall-web/mesa-do-mestre-releases/releases/latest)**. Depois de instalado, o app se atualiza sozinho a partir daqui.
+Baixe o `Dungeon-Desk-Setup-x.y.z.exe` da versão mais recente em **[Releases](https://github.com/offstageskyfall-web/dungeon-desk-releases/releases/latest)**. Depois de instalado, o app se atualiza sozinho a partir daqui.
 
 ## Backup no Google Drive
 
@@ -12,4 +12,4 @@ O app pode guardar cópias de segurança no seu Google Drive. Veja como seus dad
 
 ## Contato
 
-Dúvidas e problemas: abra uma [Issue](https://github.com/offstageskyfall-web/mesa-do-mestre-releases/issues) neste repositório.
+Dúvidas e problemas: abra uma [Issue](https://github.com/offstageskyfall-web/dungeon-desk-releases/issues) neste repositório.
