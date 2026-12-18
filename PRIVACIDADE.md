@@ -27,4 +27,4 @@ O uso de informações recebidas das APIs do Google segue a [Política de Dados 
 
 ## Contato
 
-Abra uma [Issue](https://github.com/offstageskyfall-web/mesa-do-mestre-releases/issues) no repositório do Dungeon Desk.
+Abra uma [Issue](https://github.com/offstageskyfall-web/dungeon-desk-releases/issues) no repositório do Dungeon Desk.
