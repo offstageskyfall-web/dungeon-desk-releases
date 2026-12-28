@@ -19,6 +19,16 @@ Gratuito, de código aberto e compatível com a quinta edição.
 
 </div>
 
+## Veja em menos de dois minutos
+
+<div align="center">
+
+<a href="https://youtu.be/SrVSU37j9IY"><img src="imagens/video-de-lancamento.jpg" width="720" alt="Assistir ao vídeo de lançamento do Dungeon Desk no YouTube"></a>
+
+[Assistir no YouTube](https://youtu.be/SrVSU37j9IY)
+
+</div>
+
 ## Só o Mestre instala
 
 O app roda no computador do Mestre. Os jogadores entram pelo navegador, com um link, sem instalar nada e sem criar conta. Funciona na mesma rede ou pela internet.
